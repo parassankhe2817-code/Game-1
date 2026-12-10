@@ -1,0 +1,100 @@
+{
+  "asset_name": "Segmented_Abyssal_Worm_2D_Assets",
+  "format": "PNG (32-bit RGBA Transparent)",
+  "ground_included": false,
+  "full_sprite": {
+    "file": "01_full_worm/worm_full_isolated.png",
+    "width": 165,
+    "height": 487,
+    "pivot": [
+      82,
+      487
+    ]
+  },
+  "emerge_animation": {
+    "spritesheet": "02_animations_emerge_and_attack/worm_emerge_spritesheet.png",
+    "frame_count": 6,
+    "frame_width": 213,
+    "frame_height": 511,
+    "pivot_bottom_center": [
+      106,
+      503
+    ],
+    "frames": [
+      "emerge_01.png",
+      "emerge_02.png",
+      "emerge_03.png",
+      "emerge_04.png",
+      "emerge_05.png",
+      "emerge_06.png"
+    ]
+  },
+  "attack_animation": {
+    "spritesheet": "02_animations_emerge_and_attack/worm_attack_spritesheet.png",
+    "frame_count": 6,
+    "frame_width": 323,
+    "frame_height": 531,
+    "pivot_bottom_center": [
+      118,
+      523
+    ],
+    "frames": [
+      "attack_01_windup.png",
+      "attack_02_lunge_start.png",
+      "attack_03_bite_strike.png",
+      "attack_04_spit_attack.png",
+      "attack_05_recoil.png",
+      "attack_06_idle_roar.png"
+    ]
+  },
+  "modular_parts": {
+    "spritesheet": "03_modular_rigging_parts/worm_modular_parts_sheet.png",
+    "parts": [
+      {
+        "file": "part_01_head_maw.png",
+        "width": 157,
+        "height": 140
+      },
+      {
+        "file": "part_02_segment_neck_veins.png",
+        "width": 157,
+        "height": 72
+      },
+      {
+        "file": "part_03_segment_pustules_up.png",
+        "width": 157,
+        "height": 66
+      },
+      {
+        "file": "part_04_segment_pustules_mid.png",
+        "width": 157,
+        "height": 68
+      },
+      {
+        "file": "part_05_segment_slime_mid.png",
+        "width": 157,
+        "height": 66
+      },
+      {
+        "file": "part_06_segment_pustules_low.png",
+        "width": 157,
+        "height": 70
+      },
+      {
+        "file": "part_07_segment_lower_veins.png",
+        "width": 157,
+        "height": 66
+      },
+      {
+        "file": "part_08_segment_base_cap.png",
+        "width": 124,
+        "height": 77
+      },
+      {
+        "file": "vfx_slime_spit_orb.png",
+        "width": 56,
+        "height": 56
+      }
+    ]
+  }
+}

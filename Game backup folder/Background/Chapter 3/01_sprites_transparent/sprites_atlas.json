@@ -1,0 +1,260 @@
+{
+  "source_image": "image_52f82e.jpg",
+  "source_dimensions": {
+    "width": 1024,
+    "height": 682
+  },
+  "spritesheet": {
+    "file": "birds_spritesheet.png",
+    "width": 520,
+    "height": 333,
+    "grid": {
+      "columns": 5,
+      "rows": 3,
+      "cell_width": 104,
+      "cell_height": 111
+    }
+  },
+  "sprites": [
+    {
+      "id": "bird_01",
+      "file": "bird_01.png",
+      "sheet_rect": {
+        "x": 33,
+        "y": 39,
+        "width": 37,
+        "height": 33
+      },
+      "original_rect": {
+        "x": 282,
+        "y": 81,
+        "width": 37,
+        "height": 33
+      }
+    },
+    {
+      "id": "bird_02",
+      "file": "bird_02.png",
+      "sheet_rect": {
+        "x": 120,
+        "y": 20,
+        "width": 72,
+        "height": 71
+      },
+      "original_rect": {
+        "x": 700,
+        "y": 76,
+        "width": 72,
+        "height": 71
+      }
+    },
+    {
+      "id": "bird_03",
+      "file": "bird_03.png",
+      "sheet_rect": {
+        "x": 216,
+        "y": 13,
+        "width": 88,
+        "height": 84
+      },
+      "original_rect": {
+        "x": 216,
+        "y": 101,
+        "width": 88,
+        "height": 84
+      }
+    },
+    {
+      "id": "bird_04",
+      "file": "bird_04.png",
+      "sheet_rect": {
+        "x": 342,
+        "y": 38,
+        "width": 43,
+        "height": 34
+      },
+      "original_rect": {
+        "x": 455,
+        "y": 138,
+        "width": 43,
+        "height": 34
+      }
+    },
+    {
+      "id": "bird_05",
+      "file": "bird_05.png",
+      "sheet_rect": {
+        "x": 425,
+        "y": 8,
+        "width": 86,
+        "height": 95
+      },
+      "original_rect": {
+        "x": 628,
+        "y": 121,
+        "width": 86,
+        "height": 95
+      }
+    },
+    {
+      "id": "bird_06",
+      "file": "bird_06.png",
+      "sheet_rect": {
+        "x": 21,
+        "y": 133,
+        "width": 61,
+        "height": 67
+      },
+      "original_rect": {
+        "x": 747,
+        "y": 166,
+        "width": 61,
+        "height": 67
+      }
+    },
+    {
+      "id": "bird_07",
+      "file": "bird_07.png",
+      "sheet_rect": {
+        "x": 143,
+        "y": 157,
+        "width": 26,
+        "height": 19
+      },
+      "original_rect": {
+        "x": 877,
+        "y": 160,
+        "width": 26,
+        "height": 19
+      }
+    },
+    {
+      "id": "bird_08",
+      "file": "bird_08.png",
+      "sheet_rect": {
+        "x": 230,
+        "y": 133,
+        "width": 60,
+        "height": 67
+      },
+      "original_rect": {
+        "x": 333,
+        "y": 204,
+        "width": 60,
+        "height": 67
+      }
+    },
+    {
+      "id": "bird_09",
+      "file": "bird_09.png",
+      "sheet_rect": {
+        "x": 342,
+        "y": 150,
+        "width": 43,
+        "height": 33
+      },
+      "original_rect": {
+        "x": 431,
+        "y": 188,
+        "width": 43,
+        "height": 33
+      }
+    },
+    {
+      "id": "bird_10",
+      "file": "bird_10.png",
+      "sheet_rect": {
+        "x": 450,
+        "y": 150,
+        "width": 36,
+        "height": 32
+      },
+      "original_rect": {
+        "x": 571,
+        "y": 190,
+        "width": 36,
+        "height": 32
+      }
+    },
+    {
+      "id": "bird_11",
+      "file": "bird_11.png",
+      "sheet_rect": {
+        "x": 21,
+        "y": 259,
+        "width": 61,
+        "height": 36
+      },
+      "original_rect": {
+        "x": 206,
+        "y": 238,
+        "width": 61,
+        "height": 36
+      }
+    },
+    {
+      "id": "bird_12",
+      "file": "bird_12.png",
+      "sheet_rect": {
+        "x": 126,
+        "y": 253,
+        "width": 60,
+        "height": 48
+      },
+      "original_rect": {
+        "x": 519,
+        "y": 254,
+        "width": 60,
+        "height": 48
+      }
+    },
+    {
+      "id": "bird_13",
+      "file": "bird_13.png",
+      "sheet_rect": {
+        "x": 233,
+        "y": 251,
+        "width": 54,
+        "height": 53
+      },
+      "original_rect": {
+        "x": 639,
+        "y": 239,
+        "width": 54,
+        "height": 53
+      }
+    },
+    {
+      "id": "bird_14",
+      "file": "bird_14.png",
+      "sheet_rect": {
+        "x": 341,
+        "y": 252,
+        "width": 46,
+        "height": 50
+      },
+      "original_rect": {
+        "x": 791,
+        "y": 259,
+        "width": 46,
+        "height": 50
+      }
+    },
+    {
+      "id": "bird_15",
+      "file": "bird_15.png",
+      "sheet_rect": {
+        "x": 456,
+        "y": 268,
+        "width": 24,
+        "height": 19
+      },
+      "original_rect": {
+        "x": 307,
+        "y": 276,
+        "width": 24,
+        "height": 19
+      }
+    }
+  ]
+}

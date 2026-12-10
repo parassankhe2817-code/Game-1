@@ -1,0 +1,267 @@
+{
+  "pack_name": "Abyssal Bridges 2D Game Map Asset Pack",
+  "base_resolution": {
+    "width": 1344,
+    "height": 766
+  },
+  "total_files": 51,
+  "assets": [
+    {
+      "file": "03_sprites_spirits/spirit_purple_wraith.png",
+      "category": "spirit_sprite",
+      "description": "Purple spectral wraith with floating orbs",
+      "width": 245,
+      "height": 210,
+      "source_bbox": [
+        470,
+        65,
+        715,
+        275
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "03_sprites_spirits/spirit_crimson_serpent.png",
+      "category": "spirit_sprite",
+      "description": "Crimson and obsidian swirling serpent wraith",
+      "width": 240,
+      "height": 160,
+      "source_bbox": [
+        425,
+        360,
+        665,
+        520
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "03_sprites_spirits/spirit_shadow_wisp.png",
+      "category": "spirit_sprite",
+      "description": "Dark indigo-black spectral wisp",
+      "width": 145,
+      "height": 160,
+      "source_bbox": [
+        1070,
+        120,
+        1215,
+        280
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "03_sprites_spirits/spirit_ethereal_twins.png",
+      "category": "spirit_sprite",
+      "description": "Pale cyan-white ethereal twin spirits",
+      "width": 229,
+      "height": 250,
+      "source_bbox": [
+        1115,
+        355,
+        1344,
+        605
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "01_layers/background_clean.png",
+      "category": "full_layer",
+      "description": "Full-resolution dark gothic mountain and mist background layer",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "01_layers/pathway_network_transparent.png",
+      "category": "full_layer",
+      "description": "Transparent PNG layer containing isolated 2.5D stone bridges, stairs, arches, and shrines",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "01_layers/spirits_layer_transparent.png",
+      "category": "full_layer",
+      "description": "Transparent PNG layer containing floating spectral spirits for independent parallax/animation",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "01_layers/map_clean_no_labels.png",
+      "category": "full_layer",
+      "description": "Full composite map with text labels removed for in-engine UI rendering",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "01_layers/map_labeled_reference.png",
+      "category": "full_layer",
+      "description": "Original composite reference map with STARTING POINT and ENDING POINT labels",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "01_layers/walkable_collision_mask.png",
+      "category": "full_layer",
+      "description": "Binary walkable surface mask for 2D navigation and collision detection",
+      "width": 1344,
+      "height": 766
+    },
+    {
+      "file": "02_sprites_shrines/starting_point_shrine.png",
+      "category": "02_sprites_shrines",
+      "description": "Starting Point golden beacon shrine and rocky cliff platform",
+      "width": 137,
+      "height": 120,
+      "source_bbox": [
+        18,
+        480,
+        155,
+        600
+      ],
+      "anchor_normalized": [
+        0.39,
+        0.45
+      ]
+    },
+    {
+      "file": "02_sprites_shrines/ending_point_shrine.png",
+      "category": "02_sprites_shrines",
+      "description": "Ending Point golden summit shrine and spire platform",
+      "width": 125,
+      "height": 120,
+      "source_bbox": [
+        1165,
+        125,
+        1290,
+        245
+      ],
+      "anchor_normalized": [
+        0.52,
+        0.46
+      ]
+    },
+    {
+      "file": "02_sprites_shrines/shrine_beacon_fx.png",
+      "category": "02_sprites_shrines",
+      "description": "Isolated golden beacon light pillar sprite for additive/pulse VFX",
+      "width": 40,
+      "height": 66,
+      "anchor_normalized": [
+        0.5,
+        0.85
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/archway_warm_portal.png",
+      "category": "04_sprites_architecture",
+      "description": "Upper-left stone archway with warm lantern glow",
+      "width": 70,
+      "height": 90,
+      "source_bbox": [
+        52,
+        202,
+        122,
+        292
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.8
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/archway_island_shrine.png",
+      "category": "04_sprites_architecture",
+      "description": "Isolated lower-left stone archway on rocky cliff island",
+      "width": 103,
+      "height": 94,
+      "source_bbox": [
+        142,
+        558,
+        245,
+        652
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.75
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/bridge_crossroad_plaza.png",
+      "category": "04_sprites_architecture",
+      "description": "4-way stone bridge junction with arched supports",
+      "width": 165,
+      "height": 115,
+      "source_bbox": [
+        385,
+        465,
+        550,
+        580
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/bridge_multi_arch_span.png",
+      "category": "04_sprites_architecture",
+      "description": "Multi-arch straight stone bridge span",
+      "width": 215,
+      "height": 115,
+      "source_bbox": [
+        680,
+        425,
+        895,
+        540
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/ruined_broken_bridge.png",
+      "category": "04_sprites_architecture",
+      "description": "Collapsed/broken stone bridge gap across central chasm",
+      "width": 217,
+      "height": 104,
+      "source_bbox": [
+        555,
+        438,
+        772,
+        542
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "file": "04_sprites_architecture/floating_citadel_island.png",
+      "category": "04_sprites_architecture",
+      "description": "Upper-right rocky citadel loop island",
+      "width": 180,
+      "height": 158,
+      "source_bbox": [
+        782,
+        102,
+        962,
+        260
+      ],
+      "anchor_normalized": [
+        0.5,
+        0.6
+      ]
+    }
+  ]
+}

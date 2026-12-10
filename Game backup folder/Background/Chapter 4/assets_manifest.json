@@ -1,0 +1,119 @@
+{
+  "pack_name": "Frozen Gothic Wasteland 2D Asset Pack",
+  "source_resolution": "1024x682",
+  "format": "PNG (RGBA with alpha transparency)",
+  "assets": [
+    {
+      "file": "environment/distant_ice_canyon.png",
+      "category": "environment",
+      "width": 189,
+      "height": 136,
+      "transparent": true
+    },
+    {
+      "file": "environment/glowing_ice_cliff_right.png",
+      "category": "environment",
+      "width": 270,
+      "height": 257,
+      "transparent": true
+    },
+    {
+      "file": "tiles/cracked_ice_floor_wide.png",
+      "category": "tiles",
+      "width": 440,
+      "height": 257,
+      "transparent": false
+    },
+    {
+      "file": "tiles/cracked_ice_tile_256a.png",
+      "category": "tiles",
+      "width": 256,
+      "height": 256,
+      "transparent": false
+    },
+    {
+      "file": "tiles/cracked_ice_tile_256b.png",
+      "category": "tiles",
+      "width": 256,
+      "height": 256,
+      "transparent": false
+    },
+    {
+      "file": "props/demon_statue_kneeling.png",
+      "category": "props",
+      "width": 64,
+      "height": 116,
+      "transparent": true
+    },
+    {
+      "file": "props/demon_statue_tall.png",
+      "category": "props",
+      "width": 133,
+      "height": 197,
+      "transparent": true
+    },
+    {
+      "file": "props/icicle_cluster_large.png",
+      "category": "props",
+      "width": 71,
+      "height": 118,
+      "transparent": true
+    },
+    {
+      "file": "props/icicle_cluster_medium.png",
+      "category": "props",
+      "width": 48,
+      "height": 134,
+      "transparent": true
+    },
+    {
+      "file": "props/skull_bone_pile.png",
+      "category": "props",
+      "width": 220,
+      "height": 130,
+      "transparent": true
+    },
+    {
+      "file": "structures/frozen_gothic_fortress.png",
+      "category": "structures",
+      "width": 266,
+      "height": 196,
+      "transparent": true
+    },
+    {
+      "file": "platforms/left_ice_cliff_platform.png",
+      "category": "platforms",
+      "width": 465,
+      "height": 173,
+      "transparent": true
+    },
+    {
+      "file": "platforms/right_ice_cliff_platform.png",
+      "category": "platforms",
+      "width": 252,
+      "height": 132,
+      "transparent": true
+    },
+    {
+      "file": "backgrounds/frozen_wasteland_full_bg.png",
+      "category": "backgrounds",
+      "width": 1024,
+      "height": 682,
+      "transparent": false
+    },
+    {
+      "file": "backgrounds/parallax_distant_mountains.png",
+      "category": "backgrounds",
+      "width": 750,
+      "height": 273,
+      "transparent": true
+    },
+    {
+      "file": "backgrounds/parallax_storm_sky.png",
+      "category": "backgrounds",
+      "width": 1024,
+      "height": 240,
+      "transparent": true
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "screen_metadata": {
+    "screen_id": "shop_menu_section_1",
+    "title": "SHOP MENU : SECTION 1",
+    "resolution": {
+      "width": 1024,
+      "height": 562
+    },
+    "hud": {
+      "mana_label": "CURRENT MANA:",
+      "initial_mana_value": 0,
+      "currency_icon": "02_ui_panels_and_buttons/mana_coin_icon_large.png"
+    },
+    "navigation_tabs": [
+      {
+        "id": "section_1",
+        "label": "[ SECTION 1 ]",
+        "state": "active",
+        "asset": "02_ui_panels_and_buttons/tab_section_1_active.png",
+        "bbox": [
+          376,
+          93,
+          511,
+          130
+        ]
+      },
+      {
+        "id": "section_2",
+        "label": "[ SECTION 2 ]",
+        "state": "inactive",
+        "asset": "02_ui_panels_and_buttons/tab_section_2_inactive.png",
+        "bbox": [
+          516,
+          95,
+          654,
+          130
+        ]
+      }
+    ],
+    "footer": {
+      "back_button": {
+        "label": "BACK",
+        "asset": "02_ui_panels_and_buttons/btn_back.png",
+        "blank_template": "06_reusable_blank_templates/btn_back_blank.png",
+        "bbox": [
+          171,
+          535,
+          294,
+          562
+        ]
+      },
+      "instruction_prompt": {
+        "text": "SELECT AN UPGRADE TO BUY",
+        "asset": "05_text_and_hud_overlays/footer_select_upgrade_to_buy.png",
+        "bbox": [
+          392,
+          536,
+          632,
+          561
+        ]
+      }
+    }
+  },
+  "color_palette": {
+    "primary_cyan_border": "#60E5F5",
+    "cyan_glow_accent": "#2CB7CC",
+    "buy_button_fill": "#22687C",
+    "panel_dark_navy": "#17232F",
+    "row_card_fill": "#1C2936",
+    "inactive_tab_border": "#465868",
+    "primary_text_white": "#F4F9FC",
+    "secondary_subtitle_grey": "#AEB9C2",
+    "hud_mana_number_cyan": "#5BE4F7"
+  },
+  "upgrades": [
+    {
+      "slot": 1,
+      "id": "damage_per_bullet",
+      "full_display_text": "DAMAGE PER BULLET INCREASE BY 5",
+      "title": "DAMAGE PER BULLET",
+      "subtitle": "INCREASE BY 5",
+      "cost": 10,
+      "currency": "MANA COINS",
+      "price_display_text": "10 MANA COINS",
+      "action_button_text": "BUY",
+      "gameplay_effect": {
+        "type": "permanent_stat_upgrade",
+        "target": "player_gun",
+        "stat": "damage_per_bullet",
+        "delta": 5,
+        "unit": "damage"
+      },
+      "visual_description": "Pixel-art diagonal brass-and-steel bullet with blue speed trails and a glowing cyan upward arrow",
+      "assets": {
+        "icon": "03_upgrade_icons/icon_01_damage_per_bullet.png",
+        "full_row_card": "04_upgrade_row_cards/row_01_damage_per_bullet_card.png",
+        "text_overlay": "05_text_and_hud_overlays/text_01_damage_per_bullet.png",
+        "price_overlay": "05_text_and_hud_overlays/price_01_10_mana_coins.png",
+        "buy_button": "02_ui_panels_and_buttons/btn_buy.png"
+      },
+      "bounding_boxes": {
+        "row_card": [
+          185,
+          143,
+          844,
+          211
+        ],
+        "icon": [
+          193,
+          148,
+          259,
+          206
+        ],
+        "text": [
+          268,
+          152,
+          462,
+          202
+        ],
+        "price": [
+          539,
+          162,
+          712,
+          193
+        ],
+        "buy_button": [
+          735,
+          161,
+          833,
+          194
+        ]
+      }
+    },
+    {
+      "slot": 2,
+      "id": "health_increase_5hp",
+      "full_display_text": "HEALTH INCREASE BY 5HP",
+      "title": "HEALTH INCREASE BY 5HP",
+      "subtitle": null,
+      "cost": 10,
+      "currency": "MANA COINS",
+      "price_display_text": "10 MANA COINS",
+      "action_button_text": "BUY",
+      "gameplay_effect": {
+        "type": "permanent_stat_upgrade",
+        "target": "player",
+        "stat": "max_health",
+        "delta": 5,
+        "unit": "HP"
+      },
+      "visual_description": "Pixel-art red heart with white inner highlight, dark outline, cyan outer glow, and '+5 HP' cyan badge",
+      "assets": {
+        "icon": "03_upgrade_icons/icon_02_health_increase_5hp.png",
+        "full_row_card": "04_upgrade_row_cards/row_02_health_increase_card.png",
+        "text_overlay": "05_text_and_hud_overlays/text_02_health_increase_5hp.png",
+        "price_overlay": "05_text_and_hud_overlays/price_02_10_mana_coins.png",
+        "buy_button": "02_ui_panels_and_buttons/btn_buy.png"
+      },
+      "bounding_boxes": {
+        "row_card": [
+          185,
+          217,
+          844,
+          285
+        ],
+        "icon": [
+          193,
+          223,
+          260,
+          282
+        ],
+        "text": [
+          268,
+          236,
+          502,
+          266
+        ],
+        "price": [
+          539,
+          236,
+          712,
+          267
+        ],
+        "buy_button": [
+          735,
+          235,
+          833,
+          268
+        ]
+      }
+    },
+    {
+      "slot": 3,
+      "id": "gun_special_ability_rapid_fire",
+      "full_display_text": "GUN SPECIAL ABILITY (RAPID FIRE FOR 10 S)",
+      "title": "GUN SPECIAL ABILITY",
+      "subtitle": "(RAPID FIRE FOR 10 S)",
+      "cost": 30,
+      "currency": "MANA COINS",
+      "price_display_text": "30 MANA COINS",
+      "action_button_text": "BUY",
+      "gameplay_effect": {
+        "type": "special_ability",
+        "target": "player_gun",
+        "ability": "rapid_fire",
+        "duration_seconds": 10
+      },
+      "visual_description": "Dark grey semi-automatic pistol firing a bright orange-yellow muzzle flash with a cyan stopwatch icon and '10s' label",
+      "assets": {
+        "icon": "03_upgrade_icons/icon_03_gun_special_ability_10s.png",
+        "full_row_card": "04_upgrade_row_cards/row_03_gun_special_ability_card.png",
+        "text_overlay": "05_text_and_hud_overlays/text_03_gun_special_ability.png",
+        "price_overlay": "05_text_and_hud_overlays/price_03_30_mana_coins.png",
+        "buy_button": "02_ui_panels_and_buttons/btn_buy.png"
+      },
+      "bounding_boxes": {
+        "row_card": [
+          185,
+          292,
+          844,
+          360
+        ],
+        "icon": [
+          192,
+          297,
+          263,
+          356
+        ],
+        "text": [
+          268,
+          302,
+          464,
+          350
+        ],
+        "price": [
+          539,
+          310,
+          714,
+          341
+        ],
+        "buy_button": [
+          735,
+          309,
+          833,
+          342
+        ]
+      }
+    },
+    {
+      "slot": 4,
+      "id": "life_line_second_life",
+      "full_display_text": "LIFE LINE (SECOND LIFE)",
+      "title": "LIFE LINE",
+      "subtitle": "(SECOND LIFE)",
+      "cost": 500,
+      "currency": "MANA COINS",
+      "price_display_text": "500 MANA COINS",
+      "action_button_text": "BUY",
+      "gameplay_effect": {
+        "type": "extra_life",
+        "target": "player",
+        "stat": "lives",
+        "delta": 1,
+        "description": "Grants a second life / revive"
+      },
+      "visual_description": "Red heart flanked by white feathered angel wings with a glowing golden halo above",
+      "assets": {
+        "icon": "03_upgrade_icons/icon_04_life_line.png",
+        "full_row_card": "04_upgrade_row_cards/row_04_life_line_card.png",
+        "text_overlay": "05_text_and_hud_overlays/text_04_life_line.png",
+        "price_overlay": "05_text_and_hud_overlays/price_04_500_mana_coins.png",
+        "buy_button": "02_ui_panels_and_buttons/btn_buy.png"
+      },
+      "bounding_boxes": {
+        "row_card": [
+          185,
+          366,
+          844,
+          434
+        ],
+        "icon": [
+          191,
+          372,
+          262,
+          429
+        ],
+        "text": [
+          268,
+          376,
+          384,
+          424
+        ],
+        "price": [
+          539,
+          384,
+          725,
+          415
+        ],
+        "buy_button": [
+          735,
+          383,
+          833,
+          416
+        ]
+      }
+    },
+    {
+      "slot": 5,
+      "id": "beear_protection",
+      "full_display_text": "BEEAR PROTECTION (INVISIBLE ARMOR ON BEEAR)",
+      "title": "BEEAR PROTECTION",
+      "subtitle": "(INVISIBLE ARMOR ON BEEAR)",
+      "cost": 50,
+      "currency": "MANA COINS",
+      "price_display_text": "50 MANA COINS",
+      "action_button_text": "BUY",
+      "gameplay_effect": {
+        "type": "companion_buff",
+        "target": "beear",
+        "ability": "invisible_armor",
+        "description": "Equips invisible protective armor on companion Beear"
+      },
+      "visual_description": "Glowing cyan bear silhouette protected inside a translucent cyan energy shield dome and shield emblem",
+      "assets": {
+        "icon": "03_upgrade_icons/icon_05_beear_protection.png",
+        "full_row_card": "04_upgrade_row_cards/row_05_beear_protection_card.png",
+        "text_overlay": "05_text_and_hud_overlays/text_05_beear_protection.png",
+        "price_overlay": "05_text_and_hud_overlays/price_05_50_mana_coins.png",
+        "buy_button": "02_ui_panels_and_buttons/btn_buy.png"
+      },
+      "bounding_boxes": {
+        "row_card": [
+          185,
+          440,
+          844,
+          508
+        ],
+        "icon": [
+          191,
+          446,
+          261,
+          502
+        ],
+        "text": [
+          268,
+          450,
+          494,
+          498
+        ],
+        "price": [
+          539,
+          458,
+          714,
+          489
+        ],
+        "buy_button": [
+          735,
+          457,
+          833,
+          490
+        ]
+      }
+    }
+  ]
+}

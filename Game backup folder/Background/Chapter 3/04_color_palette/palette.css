@@ -1,0 +1,10 @@
+:root {
+  --color-sunlit-mist: #EEDFCD; /* rgb(238, 223, 205) - 12.39% */
+  --color-cloud-cream: #D8CCBF; /* rgb(216, 204, 191) - 18.36% */
+  --color-sky-horizon: #C3BBB2; /* rgb(195, 187, 178) - 17.39% */
+  --color-warm-alabaster: #ABAAA9; /* rgb(171, 170, 169) - 17.53% */
+  --color-canyon-shadow: #969799; /* rgb(150, 151, 153) - 13.75% */
+  --color-golden-beam: #7F838B; /* rgb(127, 131, 139) - 15.02% */
+  --color-slate-ridge: #636A73; /* rgb(99, 106, 115) - 5.02% */
+  --color-deep-wing-umber: #4E3E32; /* rgb(78, 62, 50) - 0.54% */
+}

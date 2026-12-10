@@ -1,0 +1,125 @@
+{
+  "source": "image_52f82e.jpg",
+  "colors": [
+    {
+      "name": "Sunlit Mist",
+      "hex": "#EEDFCD",
+      "rgb": [
+        238,
+        223,
+        205
+      ],
+      "hsl": [
+        32.7,
+        49.3,
+        86.9
+      ],
+      "coverage_percent": 12.39
+    },
+    {
+      "name": "Cloud Cream",
+      "hex": "#D8CCBF",
+      "rgb": [
+        216,
+        204,
+        191
+      ],
+      "hsl": [
+        31.2,
+        24.3,
+        79.8
+      ],
+      "coverage_percent": 18.36
+    },
+    {
+      "name": "Sky Horizon",
+      "hex": "#C3BBB2",
+      "rgb": [
+        195,
+        187,
+        178
+      ],
+      "hsl": [
+        31.8,
+        12.4,
+        73.1
+      ],
+      "coverage_percent": 17.39
+    },
+    {
+      "name": "Warm Alabaster",
+      "hex": "#ABAAA9",
+      "rgb": [
+        171,
+        170,
+        169
+      ],
+      "hsl": [
+        30.0,
+        1.2,
+        66.7
+      ],
+      "coverage_percent": 17.53
+    },
+    {
+      "name": "Canyon Shadow",
+      "hex": "#969799",
+      "rgb": [
+        150,
+        151,
+        153
+      ],
+      "hsl": [
+        220.0,
+        1.4,
+        59.4
+      ],
+      "coverage_percent": 13.75
+    },
+    {
+      "name": "Golden Beam",
+      "hex": "#7F838B",
+      "rgb": [
+        127,
+        131,
+        139
+      ],
+      "hsl": [
+        220.0,
+        4.9,
+        52.2
+      ],
+      "coverage_percent": 15.02
+    },
+    {
+      "name": "Slate Ridge",
+      "hex": "#636A73",
+      "rgb": [
+        99,
+        106,
+        115
+      ],
+      "hsl": [
+        213.8,
+        7.5,
+        42.0
+      ],
+      "coverage_percent": 5.02
+    },
+    {
+      "name": "Deep Wing Umber",
+      "hex": "#4E3E32",
+      "rgb": [
+        78,
+        62,
+        50
+      ],
+      "hsl": [
+        25.7,
+        21.9,
+        25.1
+      ],
+      "coverage_percent": 0.54
+    }
+  ]
+}

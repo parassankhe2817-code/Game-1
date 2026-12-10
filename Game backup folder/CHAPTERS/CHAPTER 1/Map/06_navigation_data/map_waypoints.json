@@ -1,0 +1,150 @@
+{
+  "map_resolution": {
+    "width": 1344,
+    "height": 766
+  },
+  "constraints": {
+    "obstacles": false,
+    "keys": false,
+    "locks": false,
+    "checkpoints": false
+  },
+  "endpoints": {
+    "starting_point": {
+      "label": "STARTING POINT",
+      "pixel": {
+        "x": 72,
+        "y": 532
+      },
+      "normalized": {
+        "u": 0.0536,
+        "v": 0.6945
+      },
+      "description": "Lower-left glowing golden shrine pedestal"
+    },
+    "ending_point": {
+      "label": "ENDING POINT",
+      "pixel": {
+        "x": 1228,
+        "y": 182
+      },
+      "normalized": {
+        "u": 0.9137,
+        "v": 0.2376
+      },
+      "description": "Upper-right glowing golden summit spire"
+    }
+  },
+  "major_junctions": [
+    {
+      "id": "J01_south_west_fork",
+      "pixel": {
+        "x": 218,
+        "y": 536
+      },
+      "normalized": {
+        "u": 0.1622,
+        "v": 0.6997
+      }
+    },
+    {
+      "id": "J02_west_mid_arch",
+      "pixel": {
+        "x": 165,
+        "y": 425
+      },
+      "normalized": {
+        "u": 0.1228,
+        "v": 0.2154
+      }
+    },
+    {
+      "id": "J03_north_west_terrace",
+      "pixel": {
+        "x": 245,
+        "y": 230
+      },
+      "normalized": {
+        "u": 0.1823,
+        "v": 0.3198
+      }
+    },
+    {
+      "id": "J04_south_crossroad_plaza",
+      "pixel": {
+        "x": 468,
+        "y": 518
+      },
+      "normalized": {
+        "u": 0.3482,
+        "v": 0.611
+      }
+    },
+    {
+      "id": "J05_central_aqueduct",
+      "pixel": {
+        "x": 665,
+        "y": 350
+      },
+      "normalized": {
+        "u": 0.4948,
+        "v": 0.8681
+      }
+    },
+    {
+      "id": "J06_central_multi_arch",
+      "pixel": {
+        "x": 785,
+        "y": 420
+      },
+      "normalized": {
+        "u": 0.5841,
+        "v": 1.0248
+      }
+    },
+    {
+      "id": "J07_north_citadel_entry",
+      "pixel": {
+        "x": 805,
+        "y": 275
+      },
+      "normalized": {
+        "u": 0.599,
+        "v": 1.0509
+      }
+    },
+    {
+      "id": "J08_east_hex_hub",
+      "pixel": {
+        "x": 1065,
+        "y": 365
+      },
+      "normalized": {
+        "u": 0.7924,
+        "v": 1.3903
+      }
+    },
+    {
+      "id": "J09_south_east_switchback",
+      "pixel": {
+        "x": 1155,
+        "y": 525
+      },
+      "normalized": {
+        "u": 0.8594,
+        "v": 1.5078
+      }
+    },
+    {
+      "id": "J10_summit_approach",
+      "pixel": {
+        "x": 1125,
+        "y": 195
+      },
+      "normalized": {
+        "u": 0.8371,
+        "v": 1.4687
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "character": "Shadow Stitched Beear",
+  "frame_size": {
+    "width": 280,
+    "height": 500
+  },
+  "scaled_50pct_frame_size": {
+    "width": 140,
+    "height": 250
+  },
+  "anchor_pivot": {
+    "x": 111,
+    "y": 482
+  },
+  "animations": {
+    "idle_right": {
+      "frames": 6,
+      "recommended_fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/idle_right_sheet.png"
+    },
+    "idle_left": {
+      "frames": 6,
+      "recommended_fps": 8,
+      "loop": true,
+      "sheet": "spritesheets/idle_left_sheet.png"
+    },
+    "walk_right": {
+      "frames": 8,
+      "recommended_fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/walk_right_sheet.png"
+    },
+    "walk_left": {
+      "frames": 8,
+      "recommended_fps": 12,
+      "loop": true,
+      "sheet": "spritesheets/walk_left_sheet.png"
+    }
+  },
+  "modular_parts": [
+    "head_hood",
+    "hood_tail",
+    "torso",
+    "arm_front",
+    "leg_front",
+    "leg_back",
+    "eyes_glow"
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "source_resolution": {
+    "width": 1024,
+    "height": 661
+  },
+  "assets": [
+    {
+      "file": "01_platforms/platform_top_left_upper.png",
+      "category": "platform",
+      "x": 0,
+      "y": 82,
+      "width": 78,
+      "height": 38,
+      "notes": "Top-left upper ledge"
+    },
+    {
+      "file": "01_platforms/platform_top_left_lower.png",
+      "category": "platform",
+      "x": 0,
+      "y": 198,
+      "width": 96,
+      "height": 45,
+      "notes": "Top-left lower ledge"
+    },
+    {
+      "file": "01_platforms/platform_mid_left.png",
+      "category": "platform",
+      "x": 165,
+      "y": 185,
+      "width": 179,
+      "height": 47,
+      "notes": "Mid-left floating rock platform"
+    },
+    {
+      "file": "01_platforms/platform_top_center_left.png",
+      "category": "platform",
+      "x": 341,
+      "y": 82,
+      "width": 99,
+      "height": 43,
+      "notes": "Top-center left bridge anchor platform"
+    },
+    {
+      "file": "01_platforms/platform_top_center_right.png",
+      "category": "platform",
+      "x": 575,
+      "y": 82,
+      "width": 101,
+      "height": 43,
+      "notes": "Top-center right bridge anchor platform"
+    },
+    {
+      "file": "01_platforms/platform_center_hanging.png",
+      "category": "platform",
+      "x": 441,
+      "y": 219,
+      "width": 100,
+      "height": 47,
+      "notes": "Center hanging rock platform"
+    },
+    {
+      "file": "01_platforms/platform_lower_left_hanging.png",
+      "category": "platform",
+      "x": 303,
+      "y": 311,
+      "width": 79,
+      "height": 46,
+      "notes": "Lower-left hanging rock platform"
+    },
+    {
+      "file": "01_platforms/platform_mid_right.png",
+      "category": "platform",
+      "x": 614,
+      "y": 184,
+      "width": 211,
+      "height": 54,
+      "notes": "Mid-right long floating platform"
+    },
+    {
+      "file": "01_platforms/platform_top_right_ledge.png",
+      "category": "platform",
+      "x": 895,
+      "y": 100,
+      "width": 88,
+      "height": 39,
+      "notes": "Top-right upper ledge"
+    },
+    {
+      "file": "01_platforms/platform_castle_ledge.png",
+      "category": "platform",
+      "x": 828,
+      "y": 230,
+      "width": 82,
+      "height": 42,
+      "notes": "Castle side overhanging ledge"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_left_full.png",
+      "category": "terrain",
+      "x": 0,
+      "y": 336,
+      "width": 471,
+      "height": 325,
+      "notes": "Complete bottom-left multi-tier cliff"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_left_upper_tier.png",
+      "category": "terrain",
+      "x": 0,
+      "y": 336,
+      "width": 239,
+      "height": 183,
+      "notes": "Upper rocky tier of bottom-left cliff"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_left_lower_tier.png",
+      "category": "terrain",
+      "x": 0,
+      "y": 507,
+      "width": 471,
+      "height": 154,
+      "notes": "Lower stone ledge of bottom-left cliff"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_right_full.png",
+      "category": "terrain",
+      "x": 739,
+      "y": 358,
+      "width": 285,
+      "height": 303,
+      "notes": "Complete bottom-right multi-tier cliff"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_right_upper_tier.png",
+      "category": "terrain",
+      "x": 752,
+      "y": 358,
+      "width": 272,
+      "height": 157,
+      "notes": "Upper tier of bottom-right cliff"
+    },
+    {
+      "file": "02_terrain_cliffs/cliff_bottom_right_lower_tier.png",
+      "category": "terrain",
+      "x": 721,
+      "y": 505,
+      "width": 303,
+      "height": 156,
+      "notes": "Lower tier of bottom-right cliff"
+    },
+    {
+      "file": "03_ladders/ladder_top_left.png",
+      "category": "ladder",
+      "x": 23,
+      "y": 82,
+      "width": 23,
+      "height": 124,
+      "notes": "Top-left ladder"
+    },
+    {
+      "file": "03_ladders/ladder_mid_left.png",
+      "category": "ladder",
+      "x": 85,
+      "y": 424,
+      "width": 25,
+      "height": 96,
+      "notes": "Mid-left cliff ladder"
+    },
+    {
+      "file": "03_ladders/ladder_bottom_left.png",
+      "category": "ladder",
+      "x": 80,
+      "y": 526,
+      "width": 24,
+      "height": 116,
+      "notes": "Bottom-left cliff ladder"
+    },
+    {
+      "file": "03_ladders/ladder_top_right.png",
+      "category": "ladder",
+      "x": 894,
+      "y": 102,
+      "width": 22,
+      "height": 132,
+      "notes": "Top-right castle ladder"
+    },
+    {
+      "file": "03_ladders/ladder_mid_right.png",
+      "category": "ladder",
+      "x": 940,
+      "y": 378,
+      "width": 26,
+      "height": 126,
+      "notes": "Mid-right cliff ladder"
+    },
+    {
+      "file": "03_ladders/ladder_bottom_right.png",
+      "category": "ladder",
+      "x": 932,
+      "y": 522,
+      "width": 26,
+      "height": 139,
+      "notes": "Bottom-right cliff ladder"
+    },
+    {
+      "file": "04_bridges_and_chains/bridge_top_center.png",
+      "category": "bridge",
+      "x": 436,
+      "y": 65,
+      "width": 142,
+      "height": 29,
+      "notes": "Top-center metal suspension rail bridge"
+    },
+    {
+      "file": "04_bridges_and_chains/chain_top_center.png",
+      "category": "chain",
+      "x": 480,
+      "y": 93,
+      "width": 10,
+      "height": 131,
+      "notes": "Chain hanging from top bridge to center platform"
+    },
+    {
+      "file": "04_bridges_and_chains/chain_mid_hanging.png",
+      "category": "chain",
+      "x": 480,
+      "y": 265,
+      "width": 10,
+      "height": 97,
+      "notes": "Dangling chain below center platform"
+    },
+    {
+      "file": "04_bridges_and_chains/chain_with_ring.png",
+      "category": "chain",
+      "x": 335,
+      "y": 358,
+      "width": 20,
+      "height": 96,
+      "notes": "Hanging chain with grab ring"
+    },
+    {
+      "file": "05_structures_and_props/castle_gatehouse.png",
+      "category": "prop",
+      "x": 819,
+      "y": 141,
+      "width": 205,
+      "height": 233,
+      "notes": "Stone castle fortress with barred iron gate"
+    },
+    {
+      "file": "05_structures_and_props/wooden_sign_right.png",
+      "category": "prop",
+      "x": 958,
+      "y": 339,
+      "width": 51,
+      "height": 29,
+      "notes": "Wooden signpost on right cliff"
+    },
+    {
+      "file": "05_structures_and_props/wooden_sign_left.png",
+      "category": "prop",
+      "x": 0,
+      "y": 318,
+      "width": 32,
+      "height": 23,
+      "notes": "Wooden signpost on left slope"
+    },
+    {
+      "file": "05_structures_and_props/skull_prop.png",
+      "category": "prop",
+      "x": 254,
+      "y": 518,
+      "width": 35,
+      "height": 28,
+      "notes": "Decorative skull prop on lower-left ledge"
+    },
+    {
+      "file": "06_hazards_and_spikes/spikes_row_left.png",
+      "category": "hazard",
+      "x": 131,
+      "y": 404,
+      "width": 85,
+      "height": 13,
+      "notes": "Horizontal row of iron spikes"
+    },
+    {
+      "file": "06_hazards_and_spikes/spikes_slope_left.png",
+      "category": "hazard",
+      "x": 33,
+      "y": 342,
+      "width": 91,
+      "height": 70,
+      "notes": "Diagonal slope spikes"
+    },
+    {
+      "file": "06_hazards_and_spikes/stalagmites_right.png",
+      "category": "hazard",
+      "x": 768,
+      "y": 157,
+      "width": 26,
+      "height": 32,
+      "notes": "Rock stalagmite spikes on mid-right platform"
+    }
+  ]
+}

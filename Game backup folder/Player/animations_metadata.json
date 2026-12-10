@@ -1,0 +1,464 @@
+{
+  "character": "Black Pixel Stickman (Golden Eagle Equipped)",
+  "native_frame_size": {
+    "width": 54,
+    "height": 58
+  },
+  "scaled_8x_frame_size": {
+    "width": 432,
+    "height": 464
+  },
+  "ground_baseline_y_native": 53,
+  "center_anchor_x_native": 18,
+  "animations": {
+    "idle": {
+      "frame_count": 2,
+      "recommended_fps": 4,
+      "loop": true,
+      "frames": [
+        {
+          "name": "idle_01",
+          "file": "idle/idle_01.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 23
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 184
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 7,
+            "width": 35,
+            "height": 47
+          }
+        },
+        {
+          "name": "idle_02",
+          "file": "idle/idle_02.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 8,
+            "width": 35,
+            "height": 46
+          }
+        }
+      ]
+    },
+    "walk": {
+      "frame_count": 6,
+      "recommended_fps": 10,
+      "loop": true,
+      "frames": [
+        {
+          "name": "walk_01",
+          "file": "walk/walk_01.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 8,
+            "width": 35,
+            "height": 46
+          }
+        },
+        {
+          "name": "walk_02",
+          "file": "walk/walk_02.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 8,
+            "width": 35,
+            "height": 46
+          }
+        },
+        {
+          "name": "walk_03",
+          "file": "walk/walk_03.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 22
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 176
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 6,
+            "width": 35,
+            "height": 48
+          }
+        },
+        {
+          "name": "walk_04",
+          "file": "walk/walk_04.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 8,
+            "width": 35,
+            "height": 46
+          }
+        },
+        {
+          "name": "walk_05",
+          "file": "walk/walk_05.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 8,
+            "width": 35,
+            "height": 46
+          }
+        },
+        {
+          "name": "walk_06",
+          "file": "walk/walk_06.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 22
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 176
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 6,
+            "width": 35,
+            "height": 48
+          }
+        }
+      ]
+    },
+    "run": {
+      "frame_count": 6,
+      "recommended_fps": 14,
+      "loop": true,
+      "frames": [
+        {
+          "name": "run_01",
+          "file": "run/run_01.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 23
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 184
+          },
+          "tight_bounds_native": {
+            "x": 7,
+            "y": 8,
+            "width": 39,
+            "height": 46
+          }
+        },
+        {
+          "name": "run_02",
+          "file": "run/run_02.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 9,
+            "width": 37,
+            "height": 45
+          }
+        },
+        {
+          "name": "run_03",
+          "file": "run/run_03.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 21
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 168
+          },
+          "tight_bounds_native": {
+            "x": 11,
+            "y": 6,
+            "width": 35,
+            "height": 46
+          }
+        },
+        {
+          "name": "run_04",
+          "file": "run/run_04.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 23
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 184
+          },
+          "tight_bounds_native": {
+            "x": 6,
+            "y": 8,
+            "width": 40,
+            "height": 46
+          }
+        },
+        {
+          "name": "run_05",
+          "file": "run/run_05.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 24
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 192
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 9,
+            "width": 37,
+            "height": 45
+          }
+        },
+        {
+          "name": "run_06",
+          "file": "run/run_06.png",
+          "muzzle_point_native": {
+            "x": 46,
+            "y": 21
+          },
+          "muzzle_point_8x": {
+            "x": 368,
+            "y": 168
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 6,
+            "width": 37,
+            "height": 46
+          }
+        }
+      ]
+    },
+    "jump": {
+      "frame_count": 5,
+      "recommended_fps": 12,
+      "loop": false,
+      "frames": [
+        {
+          "name": "jump_01_anticipation",
+          "file": "jump/jump_01_anticipation.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 27
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 216
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 12,
+            "width": 36,
+            "height": 42
+          }
+        },
+        {
+          "name": "jump_02_rise",
+          "file": "jump/jump_02_rise.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 19
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 152
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 3,
+            "width": 36,
+            "height": 46
+          }
+        },
+        {
+          "name": "jump_03_apex",
+          "file": "jump/jump_03_apex.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 17
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 136
+          },
+          "tight_bounds_native": {
+            "x": 8,
+            "y": 1,
+            "width": 37,
+            "height": 41
+          }
+        },
+        {
+          "name": "jump_04_fall",
+          "file": "jump/jump_04_fall.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 20
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 160
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 4,
+            "width": 36,
+            "height": 46
+          }
+        },
+        {
+          "name": "jump_05_land",
+          "file": "jump/jump_05_land.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 26
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 208
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 11,
+            "width": 35,
+            "height": 43
+          }
+        }
+      ]
+    },
+    "crouch": {
+      "frame_count": 4,
+      "recommended_fps": 8,
+      "loop": false,
+      "frames": [
+        {
+          "name": "crouch_01_enter",
+          "file": "crouch/crouch_01_enter.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 28
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 224
+          },
+          "tight_bounds_native": {
+            "x": 11,
+            "y": 13,
+            "width": 34,
+            "height": 41
+          }
+        },
+        {
+          "name": "crouch_02_idle",
+          "file": "crouch/crouch_02_idle.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 33
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 264
+          },
+          "tight_bounds_native": {
+            "x": 10,
+            "y": 18,
+            "width": 35,
+            "height": 36
+          }
+        },
+        {
+          "name": "crouch_03_walk_01",
+          "file": "crouch/crouch_03_walk_01.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 33
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 264
+          },
+          "tight_bounds_native": {
+            "x": 9,
+            "y": 18,
+            "width": 36,
+            "height": 36
+          }
+        },
+        {
+          "name": "crouch_04_walk_02",
+          "file": "crouch/crouch_04_walk_02.png",
+          "muzzle_point_native": {
+            "x": 45,
+            "y": 34
+          },
+          "muzzle_point_8x": {
+            "x": 360,
+            "y": 272
+          },
+          "tight_bounds_native": {
+            "x": 12,
+            "y": 19,
+            "width": 33,
+            "height": 35
+          }
+        }
+      ]
+    }
+  }
+}

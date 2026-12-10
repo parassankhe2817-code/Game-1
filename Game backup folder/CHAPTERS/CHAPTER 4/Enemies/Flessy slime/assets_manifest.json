@@ -1,0 +1,47 @@
+{
+  "padding_px": 8,
+  "assets": [
+    {
+      "file": "01_wing_left_solid.png",
+      "width": 297,
+      "height": 222,
+      "description": "Top-left solid eldritch wing covered in eyes"
+    },
+    {
+      "file": "02_wing_left_splatter.png",
+      "width": 366,
+      "height": 214,
+      "description": "Left-facing eldritch wing with black ink splatter"
+    },
+    {
+      "file": "03_wing_right_splatter.png",
+      "width": 367,
+      "height": 217,
+      "description": "Right-facing eldritch wing with black ink splatter"
+    },
+    {
+      "file": "04_platform_long.png",
+      "width": 522,
+      "height": 81,
+      "description": "Long horizontal dripping eye-covered platform/bridge"
+    },
+    {
+      "file": "05_platform_floating.png",
+      "width": 299,
+      "height": 167,
+      "description": "Thick floating island platform with eyes and drips"
+    },
+    {
+      "file": "06_block_slime.png",
+      "width": 145,
+      "height": 136,
+      "description": "Dripping black organic slime block/tile"
+    },
+    {
+      "file": "07_eyeball_orb.png",
+      "width": 152,
+      "height": 156,
+      "description": "Standalone bloodshot eyeball orb/projectile"
+    }
+  ]
+}

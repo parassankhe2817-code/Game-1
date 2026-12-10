@@ -1,0 +1,479 @@
+{
+  "source_image": "image_6d981c.jpg",
+  "source_resolution": [
+    796,
+    507
+  ],
+  "assets": {
+    "full_creature": [
+      {
+        "file": "01_full_creature/arachnid_creature_full.png",
+        "source_bbox": [
+          0,
+          0,
+          796,
+          507
+        ],
+        "size": [
+          796,
+          507
+        ]
+      },
+      {
+        "file": "01_full_creature/arachnid_creature_trimmed.png",
+        "source_bbox": [
+          62,
+          0,
+          734,
+          507
+        ],
+        "size": [
+          734,
+          507
+        ]
+      },
+      {
+        "file": "01_full_creature/arachnid_creature_facing_right.png",
+        "size": [
+          734,
+          507
+        ],
+        "note": "Horizontally mirrored variant facing right"
+      }
+    ],
+    "body": {
+      "file": "02_modular_body_and_legs/cephalothorax_head.png",
+      "source_bbox": [
+        689,
+        0,
+        107,
+        415
+      ],
+      "size": [
+        107,
+        415
+      ]
+    },
+    "legs": [
+      {
+        "file": "02_modular_body_and_legs/leg_01_front_upper.png",
+        "source_bbox": [
+          64,
+          30,
+          637,
+          218
+        ],
+        "size": [
+          637,
+          218
+        ],
+        "root_pivot_local": [
+          630,
+          53
+        ],
+        "tip_local": [
+          7,
+          207
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_02_front_mid.png",
+        "source_bbox": [
+          140,
+          97,
+          561,
+          218
+        ],
+        "size": [
+          561,
+          218
+        ],
+        "root_pivot_local": [
+          554,
+          8
+        ],
+        "tip_local": [
+          6,
+          207
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_03_mid_upper.png",
+        "source_bbox": [
+          242,
+          157,
+          459,
+          205
+        ],
+        "size": [
+          459,
+          205
+        ],
+        "root_pivot_local": [
+          452,
+          11
+        ],
+        "tip_local": [
+          6,
+          189
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_04_mid_lower.png",
+        "source_bbox": [
+          327,
+          201,
+          374,
+          306
+        ],
+        "size": [
+          374,
+          306
+        ],
+        "root_pivot_local": [
+          367,
+          10
+        ],
+        "tip_local": [
+          6,
+          292
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_05_rear_upper.png",
+        "source_bbox": [
+          522,
+          261,
+          201,
+          246
+        ],
+        "size": [
+          201,
+          246
+        ],
+        "root_pivot_local": [
+          194,
+          30
+        ],
+        "tip_local": [
+          6,
+          201
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_06_rear_lower.png",
+        "source_bbox": [
+          620,
+          333,
+          153,
+          174
+        ],
+        "size": [
+          153,
+          174
+        ],
+        "root_pivot_local": [
+          146,
+          30
+        ],
+        "tip_local": [
+          6,
+          128
+        ]
+      },
+      {
+        "file": "02_modular_body_and_legs/leg_07_bottom_right_tip.png",
+        "source_bbox": [
+          766,
+          379,
+          30,
+          128
+        ],
+        "size": [
+          30,
+          128
+        ],
+        "root_pivot_local": [
+          29,
+          77
+        ],
+        "tip_local": [
+          6,
+          23
+        ]
+      }
+    ],
+    "articulated_leg_segments": [
+      {
+        "leg": "leg_01_front_upper",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_01_front_upper_upper_femur.png",
+          "source_bbox": [
+            273,
+            31,
+            427,
+            65
+          ],
+          "size": [
+            427,
+            65
+          ],
+          "body_pivot_local": [
+            421,
+            52
+          ],
+          "knee_socket_local": [
+            5,
+            33
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_01_front_upper_lower_claw.png",
+          "source_bbox": [
+            65,
+            35,
+            221,
+            212
+          ],
+          "size": [
+            221,
+            212
+          ],
+          "knee_pivot_local": [
+            213,
+            29
+          ],
+          "claw_tip_local": [
+            6,
+            202
+          ]
+        }
+      },
+      {
+        "leg": "leg_02_front_mid",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_02_front_mid_upper_femur.png",
+          "source_bbox": [
+            273,
+            98,
+            427,
+            93
+          ],
+          "size": [
+            427,
+            93
+          ],
+          "body_pivot_local": [
+            421,
+            7
+          ],
+          "knee_socket_local": [
+            5,
+            66
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_02_front_mid_lower_claw.png",
+          "source_bbox": [
+            141,
+            133,
+            145,
+            181
+          ],
+          "size": [
+            145,
+            181
+          ],
+          "knee_pivot_local": [
+            137,
+            31
+          ],
+          "claw_tip_local": [
+            5,
+            171
+          ]
+        }
+      },
+      {
+        "leg": "leg_03_mid_upper",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_03_mid_upper_upper_femur.png",
+          "source_bbox": [
+            303,
+            158,
+            397,
+            165
+          ],
+          "size": [
+            397,
+            165
+          ],
+          "body_pivot_local": [
+            391,
+            10
+          ],
+          "knee_socket_local": [
+            5,
+            128
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_03_mid_upper_lower_claw.png",
+          "source_bbox": [
+            243,
+            256,
+            73,
+            105
+          ],
+          "size": [
+            73,
+            105
+          ],
+          "knee_pivot_local": [
+            65,
+            30
+          ],
+          "claw_tip_local": [
+            5,
+            90
+          ]
+        }
+      },
+      {
+        "leg": "leg_04_mid_lower",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_04_mid_lower_upper_femur.png",
+          "source_bbox": [
+            387,
+            202,
+            313,
+            227
+          ],
+          "size": [
+            313,
+            227
+          ],
+          "body_pivot_local": [
+            307,
+            9
+          ],
+          "knee_socket_local": [
+            5,
+            170
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_04_mid_lower_lower_claw.png",
+          "source_bbox": [
+            328,
+            314,
+            72,
+            193
+          ],
+          "size": [
+            72,
+            193
+          ],
+          "knee_pivot_local": [
+            64,
+            58
+          ],
+          "claw_tip_local": [
+            5,
+            179
+          ]
+        }
+      },
+      {
+        "leg": "leg_05_rear_upper",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_05_rear_upper_upper_femur.png",
+          "source_bbox": [
+            551,
+            262,
+            171,
+            215
+          ],
+          "size": [
+            171,
+            215
+          ],
+          "body_pivot_local": [
+            165,
+            29
+          ],
+          "knee_socket_local": [
+            5,
+            143
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_05_rear_upper_lower_claw.png",
+          "source_bbox": [
+            523,
+            340,
+            41,
+            167
+          ],
+          "size": [
+            41,
+            167
+          ],
+          "knee_pivot_local": [
+            33,
+            65
+          ],
+          "claw_tip_local": [
+            5,
+            122
+          ]
+        }
+      },
+      {
+        "leg": "leg_06_rear_lower",
+        "upper_segment": {
+          "file": "03_articulated_leg_segments/leg_06_rear_lower_upper_femur.png",
+          "source_bbox": [
+            651,
+            334,
+            121,
+            137
+          ],
+          "size": [
+            121,
+            137
+          ],
+          "body_pivot_local": [
+            115,
+            29
+          ],
+          "knee_socket_local": [
+            5,
+            105
+          ]
+        },
+        "lower_segment": {
+          "file": "03_articulated_leg_segments/leg_06_rear_lower_lower_claw.png",
+          "source_bbox": [
+            621,
+            408,
+            43,
+            99
+          ],
+          "size": [
+            43,
+            99
+          ],
+          "knee_pivot_local": [
+            35,
+            31
+          ],
+          "claw_tip_local": [
+            5,
+            53
+          ]
+        }
+      }
+    ]
+  }
+}
