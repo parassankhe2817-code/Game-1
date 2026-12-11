@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.1.0",
+  "target_engine": "Godot 4.x",
+  "map_name": "Frost Lich Citadel",
+  "genre": "2D_Metroidvania_SideScroller",
+  "grid_dimensions": {
+    "width": 144,
+    "height": 92,
+    "tile_size_px": 16
+  },
+  "tileset": {
+    "path_16x16": "assets/tileset/frost_citadel_tileset_16x16.png",
+    "path_32x32": "assets/tileset/frost_citadel_tileset_32x32.png",
+    "columns": 8,
+    "rows": 4,
+    "tile_legend": {
+      "0": {
+        "name": "VOID",
+        "collision": "none",
+        "layer": "background"
+      },
+      "1": {
+        "name": "STONE_WALL",
+        "collision": "solid",
+        "layer": "terrain"
+      },
+      "2": {
+        "name": "CORRIDOR_BG",
+        "collision": "walkable_bg",
+        "layer": "background"
+      },
+      "3": {
+        "name": "ICE_SNOW",
+        "collision": "solid_ice",
+        "layer": "terrain"
+      },
+      "4": {
+        "name": "LADDER",
+        "collision": "climbable",
+        "layer": "interactive"
+      },
+      "5": {
+        "name": "HAZARD_SPIKES",
+        "collision": "hazard",
+        "layer": "interactive"
+      },
+      "6": {
+        "name": "WOOD_BRIDGE",
+        "collision": "one_way",
+        "layer": "terrain"
+      },
+      "7": {
+        "name": "LOCKED_GATE",
+        "collision": "locked_gate",
+        "layer": "interactive"
+      },
+      "8": {
+        "name": "SECRET_WALL",
+        "collision": "breakable",
+        "layer": "interactive"
+      },
+      "9": {
+        "name": "WALL_BRAZIER",
+        "collision": "decor_light",
+        "layer": "decor"
+      },
+      "10": {
+        "name": "MANA_CRYSTAL",
+        "collision": "decor_glow",
+        "layer": "decor"
+      }
+    }
+  },
+  "counters": {
+    "keys": 6,
+    "secrets": 35,
+    "bosses": 4
+  },
+  "player_physics": {
+    "player_width_tiles": 1,
+    "player_height_tiles": 2,
+    "jump_height_tiles": 4,
+    "corridor_clear_height_tiles": 2,
+    "shaft_clear_width_tiles": 2
+  },
+  "zones": [
+    {
+      "id": "ZONE_1",
+      "name": "Frozen Wastes (Start)",
+      "bounds": [
+        9,
+        58,
+        56,
+        82
+      ]
+    },
+    {
+      "id": "ZONE_2",
+      "name": "Ruined Citadel",
+      "bounds": [
+        18,
+        30,
+        58,
+        58
+      ]
+    },
+    {
+      "id": "ZONE_3",
+      "name": "The Ice Chasm",
+      "bounds": [
+        58,
+        36,
+        86,
+        78
+      ]
+    },
+    {
+      "id": "ZONE_4",
+      "name": "Frost Crypts",
+      "bounds": [
+        78,
+        48,
+        132,
+        80
+      ]
+    },
+    {
+      "id": "ZONE_5",
+      "name": "The Abyssal Keep",
+      "bounds": [
+        58,
+        10,
+        114,
+        48
+      ]
+    },
+    {
+      "id": "ZONE_6",
+      "name": "Frost Lich Throne (Boss)",
+      "bounds": [
+        112,
+        8,
+        136,
+        46
+      ]
+    }
+  ],
+  "entities": {
+    "start": {
+      "x": 18,
+      "y": 74,
+      "tile_id": 16,
+      "sprite": "assets/sprites/entity_00_start_flag.png"
+    },
+    "keys": [
+      {
+        "id": "KEY_A",
+        "x": 110,
+        "y": 39,
+        "unlocks": "GATE_A",
+        "tile_id": 17
+      },
+      {
+        "id": "KEY_B",
+        "x": 82,
+        "y": 46,
+        "unlocks": "GATE_B",
+        "tile_id": 17
+      },
+      {
+        "id": "KEY_C",
+        "x": 67,
+        "y": 71,
+        "unlocks": "GATE_C",
+        "tile_id": 17
+      },
+      {
+        "id": "KEY_D",
+        "x": 77,
+        "y": 70,
+        "unlocks": "GATE_D",
+        "tile_id": 17
+      },
+      {
+        "id": "KEY_E",
+        "x": 93,
+        "y": 13,
+        "unlocks": "GATE_E",
+        "tile_id": 17
+      },
+      {
+        "id": "KEY_F",
+        "x": 118,
+        "y": 64,
+        "unlocks": "GATE_F",
+        "tile_id": 17
+      }
+    ],
+    "locks": [
+      {
+        "id": "GATE_A",
+        "x": 43,
+        "y": 52,
+        "tile_id": 7
+      },
+      {
+        "id": "GATE_B",
+        "x": 83,
+        "y": 46,
+        "tile_id": 7
+      },
+      {
+        "id": "GATE_C",
+        "x": 68,
+        "y": 70,
+        "tile_id": 7
+      },
+      {
+        "id": "GATE_D",
+        "x": 106,
+        "y": 48,
+        "tile_id": 7
+      },
+      {
+        "id": "GATE_E",
+        "x": 112,
+        "y": 16,
+        "tile_id": 7
+      },
+      {
+        "id": "GATE_F",
+        "x": 124,
+        "y": 34,
+        "tile_id": 7
+      }
+    ],
+    "bosses": [
+      {
+        "id": "BOSS_1_CITADEL_WARDEN",
+        "x": 51,
+        "y": 52,
+        "is_final": false,
+        "tile_id": 19
+      },
+      {
+        "id": "BOSS_2_BONE_SOVEREIGN",
+        "x": 122,
+        "y": 74,
+        "is_final": false,
+        "tile_id": 19
+      },
+      {
+        "id": "BOSS_3_ABYSSAL_LORD",
+        "x": 75,
+        "y": 13,
+        "is_final": false,
+        "tile_id": 19
+      },
+      {
+        "id": "FINAL_BOSS_FROST_LICH",
+        "x": 124,
+        "y": 14,
+        "is_final": true,
+        "tile_id": 20
+      }
+    ],
+    "warps": [
+      {
+        "id": "WARP_1A",
+        "x": 57,
+        "y": 38,
+        "target": "WARP_1B",
+        "tile_id": 22
+      },
+      {
+        "id": "WARP_1B",
+        "x": 96,
+        "y": 60,
+        "target": "WARP_1A",
+        "tile_id": 22
+      },
+      {
+        "id": "WARP_2A",
+        "x": 36,
+        "y": 56,
+        "target": "WARP_2B",
+        "tile_id": 22
+      },
+      {
+        "id": "WARP_2B",
+        "x": 108,
+        "y": 32,
+        "target": "WARP_2A",
+        "tile_id": 22
+      }
+    ],
+    "checkpoints": [
+      {
+        "id": "CP_1_WASTES",
+        "x": 33,
+        "y": 74,
+        "tile_id": 21
+      },
+      {
+        "id": "CP_2_CITADEL",
+        "x": 46,
+        "y": 48,
+        "tile_id": 21
+      },
+      {
+        "id": "CP_3_CHASM",
+        "x": 73,
+        "y": 58,
+        "tile_id": 21
+      },
+      {
+        "id": "CP_4_CRYPTS",
+        "x": 91,
+        "y": 66,
+        "tile_id": 21
+      },
+      {
+        "id": "CP_5_KEEP",
+        "x": 86,
+        "y": 24,
+        "tile_id": 21
+      },
+      {
+        "id": "CP_6_THRONE_ANTECHAMBER",
+        "x": 124,
+        "y": 26,
+        "tile_id": 21
+      }
+    ]
+  }
+}

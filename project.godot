@@ -1,0 +1,55 @@
+; Beear - Four Worlds
+; Godot 4.3 project. Compatibility renderer for desktop and HTML5.
+
+config_version=5
+
+[application]
+
+config/name="Beear - Four Worlds"
+run/main_scene="res://scenes/boot.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+boot_splash/bg_color=Color(0.02, 0.02, 0.04, 1)
+config/quit_on_go_back=false
+
+[autoload]
+
+GameState="*res://scripts/autoload/game_state.gd"
+SaveManager="*res://scripts/autoload/save_manager.gd"
+InputSetup="*res://scripts/autoload/input_setup.gd"
+BrightnessOverlay="*res://scripts/autoload/brightness_overlay.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[layer_names]
+
+2d_physics/layer_1="world"
+2d_physics/layer_2="player"
+2d_physics/layer_3="beear"
+2d_physics/layer_4="enemy"
+2d_physics/layer_5="collectible"
+2d_physics/layer_6="player_bullet"
+2d_physics/layer_7="hazard"
+
+[physics]
+
+common/physics_ticks_per_second=60
+2d/default_gravity=1400.0
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.02, 0.02, 0.04, 1)
+2d/snap/snap_2d_transforms_to_pixel=true
